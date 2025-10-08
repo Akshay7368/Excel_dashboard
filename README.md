@@ -7,10 +7,10 @@ Transform raw retail data into powerful insights with this interactive **Excel d
 ## 🚀 Features
 
 📊 **Key Metrics at a Glance:**
-Total Sales, Total Units Sold, Average Revenue, Top-Selling Brand, and Best-Performing Region.
+Total Sales, Total Units Sold, Average Sales, Top-Selling Brand, and Best-Performing Region.
 
 📈 **Rich Visualizations:**
-Line, Column, Pie, Map, and Treemap charts to uncover patterns and trends easily.
+Line, Column, Pie, Bar to uncover patterns and trends easily.
 
 🎛️ **Interactive Filters:**
 Use Slicers to analyze by **Region, Retailer, Brand, or Location** for in-depth comparisons.
